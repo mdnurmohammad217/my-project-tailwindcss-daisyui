@@ -1,0 +1,949 @@
+    
+   
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind Css -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Outfit Font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+
+    <!-- Internal Css -->
+
+    <style>
+        * {
+            font-family: 'Outfit', sans-serif;
+        }
+    </style>
+    <title>Shop Page</title>
+</head>
+<body>
+    <header>
+        <div class="">
+        <!-- <div class="hero min-h-screen relative overflow-hidden"> -->
+            
+            <header class=" backdrop-blur-lg max-w-full flex py-2 px-4 sm:px-10 min-h-[84px] sticky top-0 z-50">
+                <div class="flex flex-wrap items-center justify-between gap-5 w-full max-w-screen-xl mx-auto">
+                    <a href="javascript:void(0)" class="max-sm:hidden"><img src="images/logo.png" alt="logo"class="w-[100px]" /></a>
+                    <a href="javascript:void(0)" class="hidden max-sm:block"><img
+                            src="images/logo.png" alt="logo" class="w-[100px]" /></a>
+
+                    <div id="collapseMenu"
+                        class="max-lg:hidden lg:!block max-lg:before:fixed max-lg:before:bg-black max-lg:before:opacity-50 max-lg:before:inset-0 max-lg:before:z-50">
+                        <button id="toggleClose"
+                            class="lg:hidden fixed top-2 right-4 z-[100] rounded-full bg-white w-9 h-9 flex items-center justify-center border border-gray-200 cursor-pointer">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 fill-black"
+                                viewBox="0 0 320.591 320.591">
+                                <path
+                                    d="M30.391 318.583a30.37 30.37 0 0 1-21.56-7.288c-11.774-11.844-11.774-30.973 0-42.817L266.643 10.665c12.246-11.459 31.462-10.822 42.921 1.424 10.362 11.074 10.966 28.095 1.414 39.875L51.647 311.295a30.366 30.366 0 0 1-21.256 7.288z"
+                                    data-original="#000000"></path>
+                                <path
+                                    d="M287.9 318.583a30.37 30.37 0 0 1-21.257-8.806L8.83 51.963C-2.078 39.225-.595 20.055 12.143 9.146c11.369-9.736 28.136-9.736 39.504 0l259.331 257.813c12.243 11.462 12.876 30.679 1.414 42.922-.456.487-.927.958-1.414 1.414a30.368 30.368 0 0 1-23.078 7.288z"
+                                    data-original="#000000"></path>
+                            </svg>
+                        </button>
+                        <ul
+                            class="lg:flex gap-x-6 max-lg:space-y-3 max-lg:fixed max-lg:bg-white max-lg:w-1/2 max-lg:min-w-[300px] max-lg:top-0 max-lg:left-0 max-lg:p-6 max-lg:h-full max-lg:shadow-md max-lg:overflow-auto z-50">
+                            <li class="mb-6 hidden max-lg:block">
+                                <a href="javascript:void(0)"><img src="https://readymadeui.com/readymadeui.svg"
+                                        alt="logo" class="w-36" />
+                                </a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="index.html"
+                                    class="text-base text-red-400 hover:text-purple-700 block font-semibold">Home</a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="shop.html"
+                                    class="text-base text-white hover:text-purple-700 block font-semibold">Shop</a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="about.html"
+                                    class="text-base text-white hover:text-purple-700 block font-semibold">About Us</a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="prising.html"
+                                    class="text-base text-white hover:text-purple-700 block font-semibold">Prising</a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="blog.html"
+                                    class="text-base text-white hover:text-purple-700 block font-semibold">Blog</a>
+                            </li>
+                            <li class="max-lg:border-b max-lg:border-gray-300 max-lg:py-3 px-2">
+                                <a href="contact.html"
+                                    class="text-base text-white hover:text-purple-700 block font-semibold">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="flex gap-4 max-lg:ml-auto">
+                        <button
+                            class="px-5 py-2.5 text-base rounded-full font-medium tracking-wide text-white border border-purple-600 bg-purple-600 hover:bg-purple-700 transition-all cursor-pointer">Get
+                            Started</button>
+
+                        <button id="toggleOpen" class="lg:hidden cursor-pointer">
+                            <svg class="w-7 h-7" fill="#000" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd"
+                                    d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"
+                                    clip-rule="evenodd"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Background Video -->
+            <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover -z-10">
+                <source src="images/hero-section.webm" type="video/mp4">
+            </video>
+
+            <!-- Overlay -->
+            <!-- <div class="hero-overlay bg-black/5 absolute inset-0"></div> -->
+    
+
+            <div class="px-4 sm:px-10 lg:py-16 py-10">
+                <div class="max-w-screen-xl mx-auto">
+                    <div class="max-w-4xl mx-auto text-center relative z-10">
+                        <h1 class="text-white md:text-5xl text-4xl font-bold mb-6 !leading-tight">
+                            Boost Your Brand with Smart <span class="text-indigo-600">Marketing Strategies</span></h1>
+                        <p class="text-base text-slate-600 leading-relaxed">We help businesses grow by leveraging
+                            cutting-edge digital
+                            marketing strategies that drive results, increase ROI, and build lasting customer
+                            relationships.</p>
+
+                        
+
+                        <div class="mt-12 flex items-center justify-center flex-wrap gap-4">
+                            <button
+                                class="px-5 py-2.5 text-base rounded-full font-medium tracking-wide text-white border border-purple-600 bg-purple-600 hover:bg-purple-700 transition-all cursor-pointer">Get
+                                started today</button>
+                            <button
+                                class="px-5 py-2.5 text-base rounded-full font-medium tracking-wide text-white border border-purple-600 bg-transparent hover:bg-purple-100 hover:text-pink-600 transition-all cursor-pointer">Our
+                                services</button>
+                        </div>
+
+                        <div class="flex items-center flex-wrap justify-center gap-4 mt-12">
+                            <div class="flex -space-x-2">
+                                <img class="w-10 h-10 rounded-full border-2 border-white"
+                                    src="https://readymadeui.com/team-1.webp" alt="img-1" />
+                                <img class="w-10 h-10 rounded-full border-2 border-white"
+                                    src="https://readymadeui.com/team-2.webp" alt="img-2" />
+                                <img class="w-10 h-10 rounded-full border-2 border-white"
+                                    src="https://readymadeui.com/team-3.webp" alt="img-3" />
+                            </div>
+                            <div class="text-slate-600 text-base">
+                                <span class="font-semibold">Over 10,000</span> Professionals trust us
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="max-w-full w-[1100px] mx-auto">
+        <div class="p-4 mx-auto lg:max-w-screen-xl">
+            <div class="border-b border-gray-300 pb-4 bg-gray-300 rounded-2xl">
+                <h2 class="text-center text-[40px] font-bold">Shop Page</h2>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 mt-8">
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-1.webp" alt="Product-1"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Skin Glow Combo
+                            </h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(50)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$11.00</strike>$8.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-2.webp" alt="Product-2"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Crystal Glow
+                            </h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(40)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$14.00</strike>$9.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-3.webp" alt="Product-3"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Lancome La Base
+                            </h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(38)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$11.00</strike>$7.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-4.webp" alt="Product-4"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">HD Face Primer
+                            </h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(50)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$16.00</strike>$12.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-5.webp" alt="Product-5"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Sunscreen Gel
+                            </h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(30)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$18.00</strike>$12.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/sunscreen-img-6.webp" alt="Product-6"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Watermelon
+                                Sunscreen</h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" fill="#ffc107" viewBox="0 0 511.987 511">
+                                    <path
+                                        d="M114.594 501.14c-5.61 0-11.18-1.75-15.934-5.187a27.223 27.223 0 0 1-10.582-28.094l32.938-145.09L9.312 224.81a27.188 27.188 0 0 1-7.976-28.907 27.208 27.208 0 0 1 23.402-18.71l147.797-13.419L230.97 27.027c4.307-10.047 14.119-16.535 25.022-16.535s20.715 6.488 25.024 16.512l58.433 136.77 147.774 13.417c10.882.98 20.054 8.344 23.425 18.711 3.372 10.368.254 21.739-7.957 28.907L390.988 322.75l32.938 145.086c2.414 10.668-1.727 21.7-10.578 28.098-8.832 6.398-20.61 6.89-29.91 1.3l-127.446-76.16-127.445 76.203c-4.309 2.559-9.11 3.864-13.953 3.864zm141.398-112.874c4.844 0 9.64 1.3 13.953 3.859l120.278 71.938-31.086-136.942a27.21 27.21 0 0 1 8.62-26.516l105.473-92.5-139.543-12.671a27.18 27.18 0 0 1-22.613-16.493L255.992 49.895 200.844 178.96c-3.883 9.195-12.524 15.512-22.547 16.43L38.734 208.062l105.47 92.5c7.554 6.614 10.858 16.77 8.62 26.54l-31.062 136.937 120.277-71.914c4.309-2.559 9.11-3.86 13.953-3.86zm-84.586-221.848s0 .023-.023.043zm169.13-.063.023.043c0-.023 0-.023-.024-.043zm0 0"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(30)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$20.00</strike>$14.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/aloederm-cream-img-1.webp" alt="Product-7"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Aloederm Body
+                                Cream</h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(40)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$22.00</strike>$14.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col border border-gray-300 shadow-sm rounded-md p-1.5 transition-all relative overflow-hidden">
+                    <a href="javascript:void(0)" class="block">
+                        <div class="w-full bg-slate-50">
+                            <img src="https://readymadeui.com/images/aloederm-cream-img-2.webp" alt="Product-8"
+                                class="w-full aspect-square object-cover object-top" />
+                        </div>
+                        <div class="py-4 px-2 text-left">
+                            <h6 class="text-sm sm:text-[15px] font-semibold text-slate-900 line-clamp-2">Aloederm Face
+                                Cream</h6>
+                            <div class="flex items-center gap-1 mt-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0"
+                                    width="14" height="14" viewBox="0 0 511.987 511">
+                                    <path fill="#ffc107"
+                                        d="M510.652 195.902a27.158 27.158 0 0 0-23.425-18.71l-147.774-13.419-58.433-136.77c-4.31-10.023-14.122-16.509-25.024-16.509s-20.715 6.487-25.023 16.534l-58.434 136.746-147.797 13.418a27.208 27.208 0 0 0-23.402 18.71c-3.371 10.368-.258 21.739 7.957 28.907l111.7 97.96-32.938 145.09c-2.41 10.668 1.73 21.696 10.582 28.094 4.757 3.438 10.324 5.188 15.937 5.188 4.84 0 9.64-1.305 13.95-3.883l127.468-76.184 127.422 76.184c9.324 5.61 21.078 5.097 29.91-1.305a27.223 27.223 0 0 0 10.582-28.094l-32.937-145.09 111.699-97.94a27.224 27.224 0 0 0 7.98-28.927zm0 0"
+                                        data-original="#ffc107">
+                                    </path>
+                                </svg>
+                                <span class="ml-1.5 text-sm font-medium">(35)</span>
+                            </div>
+                            <div class="mt-4">
+                                <p class="text-slate-900 font-semibold text-sm sm:text-[15px] break-words">
+                                    <span class="mr-1.5">MRP:</span><strike
+                                        class="mr-1.5 text-slate-600">$20.00</strike>$12.00
+                                </p>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="h-[78px]">
+                        <div class="flex flex-col items-center w-full absolute left-0 right-0 px-2 bottom-3">
+                            <button type="button"
+                                class="flex items-center justify-center gap-2 px-2 py-2 cursor-pointer rounded-md text-white text-sm sm:text-[15px] font-medium whitespace-nowrap border-0 outline-0 w-full bg-purple-700 hover:bg-purple-800">Add
+                                to Bag</button>
+                            <button type="button"
+                                class="pb-0.5 pt-3 cursor-pointer text-sm sm:text-[15px] text-slate-900 font-medium whitespace-nowrap outline-0 flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" width="16px" height="16px"
+                                    viewBox="0 0 66 66">
+                                    <path
+                                        d="M45.5 4A18.53 18.53 0 0 0 32 9.86 18.5 18.5 0 0 0 0 22.5C0 40.92 29.71 59 31 59.71a2 2 0 0 0 2.06 0C34.29 59 64 40.92 64 22.5A18.52 18.52 0 0 0 45.5 4ZM32 55.64C26.83 52.34 4 36.92 4 22.5a14.5 14.5 0 0 1 26.36-8.33 2 2 0 0 0 3.27 0A14.5 14.5 0 0 1 60 22.5c0 14.41-22.83 29.83-28 33.14Z"
+                                        data-original="#000000">
+                                    </path>
+                                </svg>
+                                <span>Add to wishlist</span></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section> 
+
+
+    <footer class="tracking-wide bg-gradient-to-br from-black via-black to-purple-700 px-8 sm:px-12 pt-16 pb-8">
+        <div class="grid min-[1200px]:grid-cols-3 gap-12 xl:gap-16">
+            <div class="min-[1200px]:max-w-sm max-w-lg w-full">
+                <a href='javascript:void(0)'>
+                    <img src="images/logo.png" alt="logo" class="w-36" />
+                </a>
+                <ul class="mt-8 flex space-x-5">
+                    <li>
+                        <a href='javascript:void(0)'>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="fill-blue-600 w-8 h-8"
+                                viewBox="0 0 49.652 49.652">
+                                <path
+                                    d="M24.826 0C11.137 0 0 11.137 0 24.826c0 13.688 11.137 24.826 24.826 24.826 13.688 0 24.826-11.138 24.826-24.826C49.652 11.137 38.516 0 24.826 0zM31 25.7h-4.039v14.396h-5.985V25.7h-2.845v-5.088h2.845v-3.291c0-2.357 1.12-6.04 6.04-6.04l4.435.017v4.939h-3.219c-.524 0-1.269.262-1.269 1.386v2.99h4.56z"
+                                    data-original="#000000" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href='javascript:void(0)'>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 112.196 112.196">
+                                <circle cx="56.098" cy="56.097" r="56.098" fill="#007ab9" data-original="#007ab9" />
+                                <path fill="#fff"
+                                    d="M89.616 60.611v23.128H76.207V62.161c0-5.418-1.936-9.118-6.791-9.118-3.705 0-5.906 2.491-6.878 4.903-.353.862-.444 2.059-.444 3.268v22.524h-13.41s.18-36.546 0-40.329h13.411v5.715c-.027.045-.065.089-.089.132h.089v-.132c1.782-2.742 4.96-6.662 12.085-6.662 8.822 0 15.436 5.764 15.436 18.149zm-54.96-36.642c-4.587 0-7.588 3.011-7.588 6.967 0 3.872 2.914 6.97 7.412 6.97h.087c4.677 0 7.585-3.098 7.585-6.97-.089-3.956-2.908-6.967-7.496-6.967zm-6.791 59.77H41.27v-40.33H27.865v40.33z"
+                                    data-original="#f1f2f2" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href='javascript:void(0)'>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 152 152">
+                                <linearGradient id="a" x1="22.26" x2="129.74" y1="22.26" y2="129.74"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#fae100" />
+                                    <stop offset=".15" stop-color="#fcb720" />
+                                    <stop offset=".3" stop-color="#ff7950" />
+                                    <stop offset=".5" stop-color="#ff1c74" />
+                                    <stop offset="1" stop-color="#6c1cd1" />
+                                </linearGradient>
+                                <g data-name="Layer 2">
+                                    <g data-name="03.Instagram">
+                                        <rect width="152" height="152" fill="url(#a)" data-original="url(#a)" rx="76" />
+                                        <g fill="#fff">
+                                            <path fill="#ffffff10"
+                                                d="M133.2 26c-11.08 20.34-26.75 41.32-46.33 60.9S46.31 122.12 26 133.2q-1.91-1.66-3.71-3.46A76 76 0 1 1 129.74 22.26q1.8 1.8 3.46 3.74z"
+                                                data-original="#ffffff10" />
+                                            <path
+                                                d="M94 36H58a22 22 0 0 0-22 22v36a22 22 0 0 0 22 22h36a22 22 0 0 0 22-22V58a22 22 0 0 0-22-22zm15 54.84A18.16 18.16 0 0 1 90.84 109H61.16A18.16 18.16 0 0 1 43 90.84V61.16A18.16 18.16 0 0 1 61.16 43h29.68A18.16 18.16 0 0 1 109 61.16z"
+                                                data-original="#ffffff" />
+                                            <path
+                                                d="m90.59 61.56-.19-.19-.16-.16A20.16 20.16 0 0 0 76 55.33 20.52 20.52 0 0 0 55.62 76a20.75 20.75 0 0 0 6 14.61 20.19 20.19 0 0 0 14.42 6 20.73 20.73 0 0 0 14.55-35.05zM76 89.56A13.56 13.56 0 1 1 89.37 76 13.46 13.46 0 0 1 76 89.56zm26.43-35.18a4.88 4.88 0 0 1-4.85 4.92 4.81 4.81 0 0 1-3.42-1.43 4.93 4.93 0 0 1 3.43-8.39 4.82 4.82 0 0 1 3.09 1.12l.1.1a3.05 3.05 0 0 1 .44.44l.11.12a4.92 4.92 0 0 1 1.1 3.12z"
+                                                data-original="#ffffff" />
+                                        </g>
+                                    </g>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href='javascript:void(0)'>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" viewBox="0 0 1227 1227">
+                                <path
+                                    d="M613.5 0C274.685 0 0 274.685 0 613.5S274.685 1227 613.5 1227 1227 952.315 1227 613.5 952.315 0 613.5 0z"
+                                    data-original="#000000" />
+                                <path fill="#fff"
+                                    d="m680.617 557.98 262.632-305.288h-62.235L652.97 517.77 470.833 252.692H260.759l275.427 400.844-275.427 320.142h62.239l240.82-279.931 192.35 279.931h210.074L680.601 557.98zM345.423 299.545h95.595l440.024 629.411h-95.595z"
+                                    data-original="#ffffff" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="min-[1200px]:col-span-2 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-white font-medium text-base">Services</h4>
+                    <ul class="mt-6 space-y-4">
+                        <li>
+                            <a href='javascript:void(0)' class="hover:text-white text-slate-400 text-sm font-normal">Web
+                                Development</a>
+                        </li>
+
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Support</a>
+                        </li>
+
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Resources</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)' class="hover:text-white text-slate-400 text-sm font-normal">App
+                                Development</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">UI/UX Design</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-medium text-base">Platforms</h4>
+                    <ul class="space-y-4 mt-6">
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Hubspot</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Integration Services</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Marketing Glossar</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">UIPath</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Marketo Integration</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-medium text-base">Company</h4>
+
+                    <ul class="space-y-4 mt-6">
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">About us</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Careers</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Blog</a>
+                        </li>
+                        <li>
+                            <a href='javascript:void(0)'
+                                class="hover:text-white text-slate-400 text-sm font-normal">Portfolio</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="mt-10 mb-8 border-gray-600" />
+
+        <div class="flex flex-wrap max-md:flex-col gap-4">
+            <ul class="md:flex md:space-x-6 max-md:space-y-4">
+                <li>
+                    <a href='javascript:void(0)' class="hover:text-white text-slate-400 text-sm font-normal">Terms of
+                        Service</a>
+                </li>
+                <li>
+                    <a href='javascript:void(0)' class="hover:text-white text-slate-400 text-sm font-normal">Privacy
+                        Policy</a>
+                </li>
+                <li>
+                    <a href='javascript:void(0)'
+                        class="hover:text-white text-slate-400 text-sm font-normal">Security</a>
+                </li>
+            </ul>
+
+            <p class="text-slate-400 text-sm md:ml-auto">© Developed By Nurmohammad. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
